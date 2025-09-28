@@ -16,7 +16,7 @@ const prizes = [
     { name: '40k', probability: 20, emoji: '💎', color: 0x2ecc71 },
     { name: '80k', probability: 7, emoji: '👑', color: 0x9b59b6 },
     { name: '100k', probability: 3, emoji: '🏆', color: 0xf39c12 },
-    { name: 'قيم اوفر', probability: 35, emoji: '🎁', color: 0x3498db },
+    { name: 'قيم اوفر', probability: 20, emoji: '🎁', color: 0x3498db },
     { name: '1m', probability: 0, emoji: '🏦', color: 0xf39c12 },
     { name: 'اعلان', probability: 10, emoji: '🎉', color: 0x2ecc71 },
     { name: 'Nitro Gaming', probability: 0, emoji: '🚀', color: 0x34495e }
